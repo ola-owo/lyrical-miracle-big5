@@ -12,7 +12,7 @@
     enabled: true,
     automerge: true,
   },
-  rangeStrategy: "update-lockfile",
+  rangeStrategy: "pin",
 
   packageRules: [
     // automerge non-breaking updates when tests pass
